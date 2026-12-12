@@ -1,12 +1,4 @@
 {
-  "https://www.databricks.com/blog/genie-slack-now-generally-available-governed-ai-cowork-right-where-work-happens": "2026-11-12T16:03:54.571370+00:00",
-  "https://www.databricks.com/blog/how-block-powers-collaborative-ai-agents-buzz-and-unity-gateway": "2026-11-12T16:03:54.571370+00:00",
-  "https://www.databricks.com/blog/air-gapped-not-data-dark-how-bright-machines-gives-customers-live-factory-dashboards-without": "2026-11-12T16:03:54.571370+00:00",
-  "https://www.databricks.com/blog/detecting-credential-driven-attacks-databricks": "2026-11-12T16:03:54.571370+00:00",
-  "https://www.databricks.com/blog/brickster-voices-meet-alasdair-anderson": "2026-11-12T16:03:54.571370+00:00",
-  "https://www.databricks.com/blog/databricks-doubles-down-ai-products-opens-new-235000-square-foot-san-francisco-headquarters": "2026-11-12T16:03:54.571370+00:00",
-  "https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory/": "2026-11-12T16:03:54.571370+00:00",
-  "https://huggingface.co/blog/3d-lora-finetuning": "2026-11-12T16:03:54.571370+00:00",
   "https://www.databricks.com/blog/dispelling-ltap-myths": "2026-11-13T15:31:17.275890+00:00",
   "https://www.databricks.com/blog/how-constellation-building-governed-data-foundation-databricks": "2026-11-13T15:31:17.275890+00:00",
   "https://www.databricks.com/blog/eclipse-aerospace-simplifies-flight-data-ingestion-databricks": "2026-11-13T15:31:17.275890+00:00",
@@ -1083,5 +1075,8 @@
   "https://claudegpt.si/news/zaya1-5-8b-diffusion": "2026-12-12T00:39:10.333820+00:00",
   "https://claudegpt.si/news/grafana-o11y-1-flash-open-weight": "2026-12-12T00:39:10.333820+00:00",
   "https://claudegpt.si/news/chatgpt-images-shop-merchandise": "2026-12-12T00:39:10.333820+00:00",
-  "https://claudegpt.si/news/anthropic-risk-report-update-december": "2026-12-12T00:39:10.333820+00:00"
+  "https://claudegpt.si/news/anthropic-risk-report-update-december": "2026-12-12T00:39:10.333820+00:00",
+  "https://claudegpt.si/news/gemini-plugins-how-to-use": "2026-12-12T23:14:02.382195+00:00",
+  "https://claudegpt.si/news/gpt-6-3-astra-vs-claude-fable-5-2": "2026-12-12T23:14:02.382195+00:00",
+  "https://claudegpt.si/news/gpt-6-3-astra": "2026-12-12T23:14:02.382195+00:00"
 }
