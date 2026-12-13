@@ -1,12 +1,4 @@
 {
-  "https://www.databricks.com/blog/dispelling-ltap-myths": "2026-11-13T15:31:17.275890+00:00",
-  "https://www.databricks.com/blog/how-constellation-building-governed-data-foundation-databricks": "2026-11-13T15:31:17.275890+00:00",
-  "https://www.databricks.com/blog/eclipse-aerospace-simplifies-flight-data-ingestion-databricks": "2026-11-13T15:31:17.275890+00:00",
-  "https://www.databricks.com/blog/how-h6ai-builds-ai-powered-financial-automation-lakebase-postgres": "2026-11-13T15:31:17.275890+00:00",
-  "https://www.databricks.com/blog/lakehousert-scale-real-time-analytics-not-your-bill": "2026-11-13T15:31:17.275890+00:00",
-  "https://blog.cloudflare.com/spend-management/": "2026-11-13T15:31:17.275890+00:00",
-  "https://huggingface.co/blog/ggml-org/llama-cpp-v1": "2026-11-13T15:31:17.275890+00:00",
-  "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": "2026-11-13T15:31:17.275890+00:00",
   "https://frappe.io/blog/culture/a-magical-universe": "2026-11-14T14:20:43.117983+00:00",
   "https://www.databricks.com/blog/spark-vs-flink": "2026-11-14T14:20:43.117983+00:00",
   "https://www.databricks.com/blog/openai-and-databricks-enterprise-ai-your-governed-data": "2026-11-14T14:20:43.117983+00:00",
@@ -1078,5 +1070,9 @@
   "https://claudegpt.si/news/anthropic-risk-report-update-december": "2026-12-12T00:39:10.333820+00:00",
   "https://claudegpt.si/news/gemini-plugins-how-to-use": "2026-12-12T23:14:02.382195+00:00",
   "https://claudegpt.si/news/gpt-6-3-astra-vs-claude-fable-5-2": "2026-12-12T23:14:02.382195+00:00",
-  "https://claudegpt.si/news/gpt-6-3-astra": "2026-12-12T23:14:02.382195+00:00"
+  "https://claudegpt.si/news/gpt-6-3-astra": "2026-12-12T23:14:02.382195+00:00",
+  "https://www.databricks.com/blog/placerai-goes-real-time-databricks": "2026-12-13T22:58:05.133736+00:00",
+  "https://claudegpt.si/news/azure-outage-storage-multiple-regions": "2026-12-13T22:58:05.133736+00:00",
+  "https://claudegpt.si/news/what-is-the-abc-conjecture": "2026-12-13T22:58:05.133736+00:00",
+  "https://claudegpt.si/news/openai-abc-conjecture-proof": "2026-12-13T22:58:05.133736+00:00"
 }
